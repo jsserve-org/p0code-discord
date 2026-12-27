@@ -1,0 +1,11 @@
+{
+  "id": "discord",
+  "name": "Discord control",
+  "description": "Lists, checks, messages, stops and settles the p0code threads you allow, from slash commands in one Discord server.",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "unofficial": true,
+  "externalServices": ["Discord (discord.com, gateway.discord.gg)"],
+  "capabilities": ["network:outbound"],
+  "httpRoutes": []
+}
